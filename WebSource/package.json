@@ -1,0 +1,22 @@
+{
+  "name": "mdreader-web-renderer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node verify.mjs && node build.mjs",
+    "check": "node verify.mjs"
+  },
+  "dependencies": {
+    "@mdit/plugin-footnote": "1.1.0",
+    "@mdit/plugin-katex": "1.1.0",
+    "@mdit/plugin-tasklist": "1.1.0",
+    "highlight.js": "11.12.0",
+    "katex": "0.18.4",
+    "markdown-it": "15.0.0",
+    "mermaid": "11.16.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.9"
+  }
+}

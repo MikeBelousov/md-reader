@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" role="img" aria-labelledby="title description">
+  <title id="title">mdReader</title>
+  <desc id="description">Декоративная карточка для проверки локальных изображений</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="240" rx="32" fill="url(#background)"/>
+  <path d="M92 62h116l42 42v74H92z" fill="#fff" opacity=".94"/>
+  <path d="M208 62v42h42" fill="none" stroke="#c7d2fe" stroke-width="8"/>
+  <path d="M119 130h102M119 153h76" stroke="#4f46e5" stroke-width="10" stroke-linecap="round"/>
+  <text x="292" y="142" fill="#fff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="58" font-weight="700">mdReader</text>
+  <text x="295" y="181" fill="#e0f2fe" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="22">Локальный Markdown на macOS</text>
+</svg>

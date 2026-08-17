@@ -1,0 +1,4 @@
+Sources/mdReader/Resources/Web/renderer.bundle.js -diff -whitespace linguist-generated=true
+Sources/mdReader/Resources/Web/styles.css linguist-generated=true
+Sources/mdReader/Resources/Web/fonts/** -diff linguist-generated=true
+Sources/mdReader/Resources/Web/THIRD_PARTY_NOTICES.txt linguist-generated=true
